@@ -54,6 +54,7 @@ int main() {
 
     for (int i = 0; i < numberOfProcesses; i++) {
         getline(cin, line);
+        if (trim(line).empty()) { i--; continue; }
 
         vector<string> parts = split(line, ',');
 
